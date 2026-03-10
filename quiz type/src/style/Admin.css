@@ -1,0 +1,208 @@
+.admin-container {
+    padding: 32px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.admin-section {
+    background: var(--surface-color);
+    padding: 32px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 32px;
+    border: 1px solid var(--border-color);
+}
+
+.admin-section-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Forms in Admin */
+.admin-form {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.admin-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.admin-input-group label {
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+/* Tables in Admin */
+.admin-table-container {
+    overflow-x: auto;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th {
+    background-color: #f8f9fa;
+    color: var(--primary-color);
+    text-align: left;
+    padding: 16px 20px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.admin-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.admin-table tr:hover {
+    background-color: #fafbfc;
+}
+
+/* Badges and Buttons */
+.category-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.stock-badge {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    font-weight: 700;
+    border: 1px solid #c8e6c9;
+}
+
+.stock-badge.critical {
+    background-color: #ffebee;
+    color: #c62828;
+    border-color: #ffcdd2;
+    animation: pulse-red 2s infinite;
+}
+
+@keyframes pulse-red {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.role-badge {
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.role-superadmin {
+    background: #fff8e1;
+    color: #b8860b;
+    border: 1px solid #ffecb3;
+}
+
+.role-admin {
+    background: #e0f2f1;
+    color: var(--primary-color);
+    border: 1px solid #b2dfdb;
+}
+
+.role-cliente {
+    background: #f8f9fa;
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+}
+
+.btn-admin {
+    padding: 10px 18px;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-edit {
+    background-color: var(--surface-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.btn-edit:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-delete {
+    background-color: transparent;
+    color: #dc3545;
+    border: 1px solid transparent;
+}
+
+.btn-delete:hover {
+    background-color: #fff5f5;
+    border-color: #dc3545;
+}
+
+.btn-save {
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-save:hover {
+    background-color: var(--accent-color);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-cancel {
+    background-color: transparent;
+    color: var(--text-muted);
+}
+
+.btn-cancel:hover {
+    background-color: #f1f3f5;
+}

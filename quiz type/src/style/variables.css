@@ -1,0 +1,42 @@
+:root {
+    /* Auto Mercado Premium Palette */
+    --primary-color: #004c3f;
+    /* Deep Forest Green */
+    --secondary-color: #c5a059;
+    /* Refined Gold */
+    --accent-color: #00664d;
+    /* Brighter Green for interactions */
+    --gold-bright: #fbc02d;
+
+    --bg-color: #f8f9fa;
+    --surface-color: #ffffff;
+    --text-main: #1a1a1a;
+    --text-muted: #6c757d;
+    --border-color: #e9ecef;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.12);
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark-theme {
+    --bg-color: #121212;
+    --surface-color: #1e1e1e;
+    --text-main: #f8f9fa;
+    --text-muted: #adb5bd;
+    --border-color: #333333;
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.5);
+    
+    /* Optional: Adjust primary/secondary for better contrast if needed */
+    --primary-color: #00897b; 
+    --secondary-color: #d4ae6a;
+}
